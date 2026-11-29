@@ -16,15 +16,15 @@ public class MySQLUtils implements DBUtils {
         Student[] students = new Student[3];
         students[0] = new Student();
         students[0].setId("ST01");
-        students[0].setId("Lewis");
+        students[0].setName("Lewis");
         
         students[1] = new Student();
         students[1].setId("ST02");
-        students[1].setId("Max");
+        students[1].setName("Max");
         
         students[2] = new Student();
         students[2].setId("ST03");
-        students[2].setId("Charles");
+        students[2].setName("Charles");
         
         return students;
     }
